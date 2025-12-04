@@ -2,6 +2,11 @@
 Raspberry Pi Inference Script for Microplastics Detection
 Captures fluorescence data from Pi HQ Camera and runs detection/classification models
 Sends results to mobile app via WiFi/Bluetooth
+
+REQUIREMENTS:
+- PyTorch >= 2.0.0 (recommended: 2.1.0)
+- Python >= 3.8
+- See PYTORCH_VERSION_GUIDE.md for installation instructions
 """
 
 import torch
