@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aqua Jyoti - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007AFF",
+                        "background-light": "#F9F9F9",
+                        "background-dark": "#101922",
+                        "text-light": "#2C3E50",
+                        "text-dark": "#E5E7EB",
+                        "placeholder-light": "#8E8E93",
+                        "placeholder-dark": "#9CA3AF",
+                        "border-light": "#E0E0E0",
+                        "border-dark": "#374151"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="flex-grow flex flex-col justify-center items-center p-6 sm:p-8">
+<div class="w-full max-w-sm mx-auto">
+<!-- Logo -->
+<div class="flex justify-center mb-8">
+<div class="flex items-center justify-center h-20 w-20 rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary text-5xl">
+                            water_drop
+                        </span>
+</div>
+</div>
+<!-- Headline & Body Text -->
+<div class="text-center mb-8">
+<h1 class="text-text-light dark:text-text-dark tracking-tight text-3xl font-bold leading-tight">Welcome Back</h1>
+<p class="text-placeholder-light dark:text-placeholder-dark text-base font-normal leading-normal pt-2">Log in to your Aqua Jyoti account</p>
+</div>
+<!-- Form -->
+<div class="flex flex-col gap-4">
+<!-- Username/Email Field -->
+<label class="flex flex-col w-full">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Username or Email</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<div class="text-placeholder-light dark:text-placeholder-dark flex border border-border-light dark:border-border-dark bg-white dark:bg-background-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">person</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary focus:ring-opacity-50 border border-border-light dark:border-border-dark bg-white dark:bg-background-dark h-14 placeholder:text-placeholder-light dark:placeholder:text-placeholder-dark p-3.5 rounded-l-none border-l-0 text-base font-normal leading-normal" placeholder="Enter your username or email" type="email" value=""/>
+</div>
+</label>
+<!-- Password Field -->
+<label class="flex flex-col w-full">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">Password</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<div class="text-placeholder-light dark:text-placeholder-dark flex border border-border-light dark:border-border-dark bg-white dark:bg-background-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary focus:ring-opacity-50 border border-border-light dark:border-border-dark bg-white dark:bg-background-dark h-14 placeholder:text-placeholder-light dark:placeholder:text-placeholder-dark p-3.5 pr-12 rounded-l-none border-l-0 text-base font-normal leading-normal" placeholder="Enter your password" type="password" value=""/>
+<div class="absolute inset-y-0 right-0 top-10 flex items-center pr-4">
+<span class="material-symbols-outlined text-placeholder-light dark:text-placeholder-dark cursor-pointer">visibility_off</span>
+</div>
+</div>
+</label>
+<!-- Forgot Password Link -->
+<div class="flex justify-end pt-1">
+<a class="text-sm font-medium text-primary hover:underline" href="#">Forgot Password?</a>
+</div>
+</div>
+<!-- Login Button -->
+<div class="pt-8">
+<button class="flex w-full items-center justify-center rounded-lg bg-primary h-14 px-6 text-base font-bold text-white shadow-sm hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-background-dark">
+                        Log In
+                    </button>
+</div>
+<!-- Sign Up Link -->
+<div class="pt-8 text-center">
+<p class="text-sm text-placeholder-light dark:text-placeholder-dark">
+                        Don't have an account? <a class="font-bold text-primary hover:underline" href="#">Sign Up</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,94 @@
+{
+  "system_configuration": {
+    "sample_volume_ml": 10.0,
+    "sample_tube_diameter_mm": 12.0,
+    "sample_tube_height_mm": 80.0,
+    "led_wavelength_nm": 405,
+    "camera_wavelength_nm": 525,
+    "camera_fps": 20,
+    "frame_width": 640,
+    "frame_height": 480,
+    "wifi_port": 7123
+  },
+  "detection_settings": {
+    "green_intensity_threshold": 50,
+    "confidence_threshold": 0.6,
+    "min_detection_frames": 5,
+    "max_detection_frames": 100,
+    "frame_buffer_size": 10,
+    "spectrum_interpolation_points": 853
+  },
+  "concentration_calculation": {
+    "reference_intensity_max": 255.0,
+    "reference_intensity_min": 0.0,
+    "concentration_formula": "log_linear",
+    "calibration_factor": 1.0,
+    "background_correction": true,
+    "normalization_method": "minmax"
+  },
+  "confidence_calculation": {
+    "method": "ensemble_voting",
+    "ensemble_models": [
+      "detection_lgb",
+      "conformer_autoencoder",
+      "deep_svdd"
+    ],
+    "voting_weights": {
+      "detection_lgb": 0.4,
+      "conformer_autoencoder": 0.3,
+      "deep_svdd": 0.3
+    },
+    "smoothing_enabled": true,
+    "smoothing_window": 5,
+    "min_ensemble_agreement": 0.5
+  },
+  "classification_settings": {
+    "confidence_threshold": 0.5,
+    "plastic_types": [
+      "PE",
+      "PP",
+      "PET",
+      "PS",
+      "NYLON",
+      "PVC"
+    ],
+    "classification_model": "classification_catboost"
+  },
+  "calibration_data": {
+    "water_reference_intensity": 15.2,
+    "water_reference_variance": 2.1,
+    "pe_reference_intensity": 145.3,
+    "pe_reference_variance": 18.5,
+    "pp_reference_intensity": 152.1,
+    "pp_reference_variance": 19.2,
+    "pet_reference_intensity": 138.7,
+    "pet_reference_variance": 16.8,
+    "ps_reference_intensity": 141.2,
+    "ps_reference_variance": 17.5,
+    "nylon_reference_intensity": 148.6,
+    "nylon_reference_variance": 18.9,
+    "pvc_reference_intensity": 142.8,
+    "pvc_reference_variance": 17.2
+  },
+  "ui_display": {
+    "show_confidence": true,
+    "show_concentration": true,
+    "show_spectral_plot": true,
+    "show_metrics_dashboard": true,
+    "show_raw_spectrum": false,
+    "update_frequency_ms": 500
+  },
+  "api_endpoints": {
+    "health": "/api/health",
+    "preview": "/api/preview",
+    "latest_detection": "/api/latest-detection",
+    "metrics": "/api/metrics",
+    "status": "/api/status",
+    "snapshot": "/api/snapshot",
+    "spectrum": "/api/spectrum",
+    "configuration": "/api/configuration",
+    "concentration": "/api/concentration",
+    "confidence": "/api/confidence",
+    "calibration": "/api/calibration"
+  }
+}

@@ -1,0 +1,32 @@
+# AquaJyoti Requirements for Raspberry Pi ONLY
+# Install this file ON RASPBERRY Pi: pip install -r requirements-rpi.txt
+# This includes picamera2 and other ARM-specific packages
+
+# Include base requirements
+-r requirements.txt
+
+# Raspberry Pi Specific Libraries (ARM64 only - exact versions)
+picamera2==0.5.0
+libcamera==0.1.0
+pybluez==0.23
+
+# System-level dependencies needed (run first):
+# sudo apt-get update
+# sudo apt-get install -y \
+#   python3-dev \
+#   libopenblas-dev \
+#   libblas-dev \
+#   liblapack-dev \
+#   libatlas-base-dev \
+#   libjasper-dev \
+#   libtiff-dev \
+#   libwebp6 \
+#   libopenjp2-7 \
+#   libharfbuzz0b \
+#   libqtgui4 \
+#   libqt4-test \
+#   libhdf5-dev \
+#   build-essential \
+#   cmake \
+#   gfortran \
+#   libboost-all-dev

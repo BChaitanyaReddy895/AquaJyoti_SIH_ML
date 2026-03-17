@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aqua Jyoti - Home Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2b8cee",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex h-16 items-center justify-between bg-background-light/80 px-4 py-3 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<h1 class="text-lg font-bold text-zinc-900 dark:text-white">Aqua Jyoti</h1>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined text-2xl">account_circle</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 pb-24 pt-4">
+<!-- Headline Text -->
+<h1 class="font-display text-[32px] font-bold leading-tight tracking-tight text-zinc-900 dark:text-white">Welcome, Jane!</h1>
+<!-- Body Text -->
+<p class="pt-1 text-base font-normal leading-normal text-zinc-600 dark:text-zinc-400">Ready to start a test.</p>
+<!-- Start Test Card -->
+<div class="pt-8 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl bg-white shadow-sm dark:bg-zinc-800/50">
+<div class="w-full rounded-t-xl bg-center bg-no-repeat aspect-[2/1] bg-cover" data-alt="Abstract blue water pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYCIYd4ZYg0804LXnqfZctsrgfkUOPsXK_KUfNtMf0IkfzSAPLc7-qRwssyVrfQelm4BFH2urRfwoo7ziliceiADTgbPDAuRGgwCeUianN1F_O2ctppkX_eFjjI9T_Aq8tdhX_JCg1oNc544u6QpIR5qRx7sN_ntcY4wMb8QhGVr1GeQrN6dgaSEBrlsAPtCY7c_vEhosHQVEtIiwsqvyNlR7MNDfFBncCspzY8j8FhaSHAZPXMvfbM8OWtOMzlYaMlJWP1xw22L4h");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+<p class="font-display text-lg font-bold leading-tight tracking-tight text-zinc-900 dark:text-white">Start a New Test</p>
+<p class="font-display text-sm font-normal leading-normal text-zinc-600 dark:text-zinc-400">Connect to a nearby Aqua Jyoti device to begin water quality testing.</p>
+<div class="pt-2">
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-11 px-4 bg-primary text-white text-base font-medium leading-normal shadow-sm">
+<span class="material-symbols-outlined">bluetooth_searching</span>
+<span class="truncate">Connect to Device</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section Header -->
+<h2 class="font-display text-[22px] font-bold leading-tight tracking-tight text-zinc-900 dark:text-white pb-3 pt-8">Recent Activity</h2>
+<!-- Recent Tests List -->
+<div class="flex flex-col gap-3">
+<!-- Test Item 1 -->
+<div class="flex items-center gap-4 rounded-xl bg-white p-4 shadow-sm dark:bg-zinc-800/50">
+<div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-primary/20 text-primary dark:bg-primary/30 dark:text-white">
+<span class="material-symbols-outlined">science</span>
+</div>
+<div class="flex-1">
+<p class="font-display font-semibold text-zinc-800 dark:text-white">Site A - Well 3</p>
+<p class="font-display text-sm text-zinc-500 dark:text-zinc-400">AQ-2943B • Completed 2h ago</p>
+</div>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-500">chevron_right</span>
+</div>
+<!-- Test Item 2 -->
+<div class="flex items-center gap-4 rounded-xl bg-white p-4 shadow-sm dark:bg-zinc-800/50">
+<div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-primary/20 text-primary dark:bg-primary/30 dark:text-white">
+<span class="material-symbols-outlined">science</span>
+</div>
+<div class="flex-1">
+<p class="font-display font-semibold text-zinc-800 dark:text-white">Riverbank Station</p>
+<p class="font-display text-sm text-zinc-500 dark:text-zinc-400">AQ-1098C • Completed 8h ago</p>
+</div>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-500">chevron_right</span>
+</div>
+</div>
+<!-- View History Button -->
+<div class="mt-4">
+<button class="flex w-full items-center justify-center rounded-lg h-10 bg-zinc-200/80 px-4 text-sm font-medium text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+          View Full History
+        </button>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 z-10 w-full max-w-md border-t border-zinc-200 bg-background-light/80 backdrop-blur-sm dark:border-zinc-800 dark:bg-background-dark/80">
+<div class="flex h-20 items-center justify-around px-4">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined text-2xl">history</span>
+<span class="text-xs font-medium">History</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined text-2xl">developer_board</span>
+<span class="text-xs font-medium">Devices</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<span class="text-xs font-medium">Settings</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

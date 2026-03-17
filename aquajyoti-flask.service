@@ -1,0 +1,22 @@
+[Unit]
+Description=AquaJyoti Microplastics Detection Server with WiFi Auto-Connect
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStartPre=/bin/sleep 15
+ExecStart=/usr/bin/python3 /home/aquajyoti/Desktop/aqua_jyoti/flask_server_pi_production.py
+WorkingDirectory=/home/aquajyoti/Desktop/aqua_jyoti
+StandardOutput=journal
+StandardError=journal
+Restart=always
+RestartSec=5
+User=root
+Environment=PYTHONUNBUFFERED=1
+Environment=DISPLAY=:0
+Environment=HOME=/home/aquajyoti
+
+[Install]
+WantedBy=multi-user.target
