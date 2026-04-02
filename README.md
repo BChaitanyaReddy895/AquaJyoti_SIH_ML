@@ -1,14 +1,14 @@
-# 🧬 AquaJyoti - Microplastics Detection ML System
+# AquaJyoti - Microplastics Detection ML System
 
 **Deep Learning Ensemble** | 853D Spectral Analysis | Multi-Model Architecture
 
 ---
 
-## 📋 Project Overview
+## Project Overview
 
 AquaJyoti is a sophisticated **machine learning system** for detecting and classifying microplastics in water samples using fluorescence spectroscopy. The system employs an **ensemble of 6 deep learning models** working in a two-stage pipeline to achieve high-accuracy detection and classification of plastic polymers.
 
-### 🎯 Key Capabilities
+### Key Capabilities
 
 - **Detection Stage**: Distinguishes between PLASTIC and WATER samples
 - **Classification Stage**: Identifies specific plastic types (PE, PP, PET, PS, PVC, PA, PU)
@@ -18,7 +18,7 @@ AquaJyoti is a sophisticated **machine learning system** for detecting and class
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ### Two-Stage ML Pipeline
 
@@ -80,20 +80,20 @@ Input: 853D Spectral Vector (from 525nm fluorescence)
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 SIHML/
-├── 🧠 Core ML System
+├── Core ML System
 │   ├── agentic_microplastics_system.py      # Main ML inference engine
 │   ├── run_detection.py                      # Simple detection script
 │   └── flask_server_pi_production.py        # REST API server
 │
-├── 📊 Utilities
+├── Utilities
 │   ├── aquajyoti_real_concentration_calculator.py
 │   └── concentration_confidence_calculator.py
 │
-├── 🤖 Trained Models (hybrid_models/)
+├── Trained Models (hybrid_models/)
 │   ├── conformer_autoencoder.pth            # 3.2 MB
 │   ├── deep_svdd.pth                        # 2.1 MB
 │   ├── detection_lgb.pkl                    # 1.8 MB
@@ -104,17 +104,17 @@ SIHML/
 │   ├── scaler_classification.pkl            # Feature scaler
 │   └── metadata.json                        # Model configuration
 │
-├── 📄 Documentation
+├── Documentation
 │   ├── README.md                            # This file
 │   └── requirements.txt                     # Python dependencies
 │
-└── 🔧 Configuration
+└── Configuration
     └── (Runtime configuration in scripts)
 ```
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone Repository
 
@@ -168,7 +168,7 @@ python flask_server_pi_production.py
 
 ---
 
-## 🔬 How It Works
+## How It Works
 
 ### Spectral Data Extraction
 
@@ -231,7 +231,7 @@ print(result)
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 ### Detection Accuracy (Stage 1)
 
@@ -255,7 +255,7 @@ print(result)
 
 ---
 
-## 🛠️ Technical Details
+## Technical Details
 
 ### Input Specifications
 
@@ -297,7 +297,7 @@ print(result)
 
 ---
 
-## 💻 API Usage Examples
+## API Usage Examples
 
 ### Python Client
 
@@ -348,7 +348,7 @@ document.getElementById('video').src = streamUrl;
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 ### Model Directory
 
@@ -389,7 +389,7 @@ self.calibration_data = {
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Test with Sample Data
 
@@ -420,25 +420,6 @@ with open('test_spectrum.pkl', 'rb') as f:
 # Analyze
 result = system.analyze_sample(spectrum)
 ```
-
----
-
-## 🐛 Troubleshooting
-
-### Models Not Loading
-
-**Issue**: `FileNotFoundError: hybrid_models/...`
-
-**Solution**:
-```bash
-# Verify model files exist
-ls hybrid_models/
-# Should show 9 files (.pth, .pkl, .json)
-
-# Check file integrity
-python -c "import torch; torch.load('hybrid_models/conformer_autoencoder.pth')"
-```
-
 ### Low Detection Accuracy
 
 **Possible causes**:
@@ -470,9 +451,7 @@ device = torch.device('cpu')
 # Process one sample at a time instead of batches
 ```
 
----
-
-## 📈 Performance Optimization
+## Performance Optimization
 
 ### For Raspberry Pi
 
@@ -501,7 +480,7 @@ def cached_prediction(spectrum_hash):
 
 ---
 
-## 📚 Research & Citations
+## Research & Citations
 
 This system is based on research in:
 - Fluorescence spectroscopy for microplastics detection
@@ -513,7 +492,7 @@ This system is based on research in:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome! Areas for improvement:
 
@@ -525,13 +504,7 @@ Contributions welcome! Areas for improvement:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see LICENSE file for details.
-
----
-
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Marine polymer dataset from oceanographic research
 - Open-source ML frameworks: PyTorch, LightGBM, CatBoost
@@ -540,20 +513,20 @@ This project is licensed under the MIT License - see LICENSE file for details.
 
 ---
 
-## 📞 Support
+## Support
 
 For issues, questions, or contributions:
 
-- **GitHub Issues**: [github.com/yourusername/aquajyoti-ml/issues](https://github.com/yourusername/aquajyoti-ml/issues)
-- **Email**: your.email@example.com
+- **GitHub Issues**: [github.com//aquajyoti-ml/issues](https://github.com/yourusername/aquajyoti-ml/issues)
+- **Email**: bchaitanyareddy895@gmail.com
 
 ---
 
-**Built with ❤️ for cleaner oceans and safer water**
+**Built with for cleaner oceans and safer water**
 
 ---
 
-## 📦 File Manifest
+## File Manifest
 
 **Total Project Size**: ~14 MB
 
@@ -591,7 +564,7 @@ For issues, questions, or contributions:
 
 ---
 
-## 🎓 Understanding the System
+## Understanding the System
 
 ### Detection Agent
 - **Input**: 853-dimensional spectrum
@@ -615,7 +588,7 @@ For issues, questions, or contributions:
 
 ---
 
-## 📊 Files Size Breakdown
+## Files Size Breakdown
 
 | Category | Size | Files |
 |----------|------|-------|
@@ -627,7 +600,7 @@ For issues, questions, or contributions:
 
 ---
 
-## 🆘 Quick Troubleshooting
+## Quick Troubleshooting
 
 | Issue | Fix |
 |-------|-----|
@@ -639,23 +612,8 @@ For issues, questions, or contributions:
 
 ---
 
-## 📖 Documentation Roadmap
 
-```
-START HERE
-    ↓
-FINAL_DEPLOYMENT_PACKAGE.md ⭐ (2 min overview)
-    ↓
-DEPLOYMENT_CHECKLIST.md (30 min step-by-step)
-    ↓
-RASPBERRY_PI_DEPLOYMENT_README.md (detailed reference)
-    ↓
-FILES_TO_UPLOAD.md (complete inventory)
-```
-
----
-
-## ✅ Pre-Deployment Verification
+## pre-Deployment Verification
 
 Run this before uploading to Pi:
 
@@ -670,12 +628,11 @@ ls -la hybrid_models/
 # - bluetooth_protocol.py: ~8KB
 # - hybrid_models/: ~13.65MB total
 
-# All should be present ✓
+# All should be present 
 ```
 
----
 
-## 🚀 Deployment Steps (Executive Summary)
+## Deployment Steps (Executive Summary)
 
 ### On Your PC
 ```bash
@@ -705,36 +662,6 @@ journalctl -u aquajyoti -f     # View live logs
 # "Processing with trained models..."
 # "Processed: PLASTIC/WATER (confidence: X.XX%)"
 # "Saved result..."
-```
-
----
-
-## 🎯 Next Steps
-
-1. **Today**: Copy files and deploy (30 min)
-2. **First run**: Test camera and Bluetooth (15 min)
-3. **First week**: Monitor system performance
-4. **Monthly**: Collect new data and retrain models
-5. **Ongoing**: Maintain logs and backup trained state
-
----
-
-## 💾 Keeping Your Work Safe
-
-### Backup trained models
-```bash
-# On Pi, create backup
-tar -czf aquajyoti_backup.tar.gz ~/aquajyoti/models/
-
-# Transfer to PC
-scp pi@raspberrypi.local:aquajyoti_backup.tar.gz ./
-```
-
-### Update trained agents
-```bash
-# If you retrain on new data
-scp trained_agents.json pi@raspberrypi.local:~/aquajyoti/models/
-sudo systemctl restart aquajyoti
 ```
 
 ---
