@@ -119,7 +119,7 @@ SIHML/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/aquajyoti-ml.git
+git clone https://github.com/BChaitanyaReddy895/AquaJyoti_SIH_ML.git
 cd aquajyoti-ml
 ```
 
@@ -517,7 +517,7 @@ Contributions welcome! Areas for improvement:
 
 For issues, questions, or contributions:
 
-- **GitHub Issues**: [github.com//aquajyoti-ml/issues](https://github.com/yourusername/aquajyoti-ml/issues)
+- **GitHub Issues**: [github.com/BChaitanyaReddy895/AquaJyoti_SIH_ML/issues](https://github.com/BChaitanyaReddy895/AquaJyoti_SIH_ML/issues)
 - **Email**: bchaitanyareddy895@gmail.com
 
 ---
@@ -637,7 +637,7 @@ ls -la hybrid_models/
 ### On Your PC
 ```bash
 cd C:\Users\chait\OneDrive\Desktop\SIHML
-# All files should be in this folder already ✓
+# All files should be in this folder already 
 ```
 
 ### Copy to Raspberry Pi
@@ -663,9 +663,6 @@ journalctl -u aquajyoti -f     # View live logs
 # "Processed: PLASTIC/WATER (confidence: X.XX%)"
 # "Saved result..."
 ```
-
----
-
 **Last Updated**: January 2026  
 **Version**: 1.0.0
 
